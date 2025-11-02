@@ -1,16 +1,28 @@
-## Hi there 👋
+## Hi there 👋 , I am Botond
 
-<!--
-**BotondGal/BotondGal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Cloud Native Consultant from Munich, Germany**
 
-Here are some ideas to get you started:
+🚀 I help organizations build modern Cloud-Native platforms and empower teams to deliver excellent software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 Currently working on:
+- Self-Service Cloud Platforms for regulated industries
+- Technical training & enablement in Cloud-Native technologies
+- Experimenting with LLMs and Agents
+
+## 💼 Expertise
+CloudNative:
+  - Kubernetes Architecture for Applications
+  - Observability (Prometheus, Grafana, Loki)
+  - Infrastructure as Code (Terraform, Helm)
+  - GitOps (ArgoCD, Flux)
+  
+Transformation, Coaching, Training:
+- Transformation Consulting to Software Engineering Teams and Leaders
+- Technical Training on Kubernetes, Cloud Native and Observability
+
+## 🔧 Current Tech Stack:
+Kubernetes, Docker, Go, Python, Helm, Terraform/OpenTofu, Grafana, Prometheus, Loki, GitHub, Linux
+
+## 📫 Let's connect
+- 💼 LinkedIn: [linkedin.com/in/botond-gal](https://linkedin.com/in/botond-gal)
+- 📍 Location: Munich, Germany
