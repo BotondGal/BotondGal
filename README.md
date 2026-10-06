@@ -1,13 +1,8 @@
 ## Hi there 👋 , I am Botond
 
-**Senior Cloud Native Consultant from Munich, Germany**
+**Platform Engineer from Munich, Germany**
 
 🚀 I help organizations build modern Cloud-Native platforms and empower teams to deliver excellent software.
-
-## 🔭 Currently working on:
-- Self-Service Cloud Platforms for regulated industries
-- Technical training & enablement in Cloud-Native technologies
-- Experimenting with LLMs and Agents
 
 ## 💼 Expertise
 CloudNative:
